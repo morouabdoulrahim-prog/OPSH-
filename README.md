@@ -48,3 +48,7 @@ python3 code/aaron.py script.opsh
 * **Pipes personnalisés :** Utilisation de `->` à la place de `|` (ex: `show f.txt -> wc -l`).
 * **Arrière-plan et signaux :** Support de `&`, nettoyage automatique des processus zombies via `SIGCHLD`, et protection contre `Ctrl+C` (`SIGINT`).
 * **Variables et substitution :** Expansion de `$VAR`, `${VAR}`, `$?`, `$!`, substitution `$(...)` et chargement automatique de `~/.opshrc`.
+
+## Video de demonstration (demo.mp4 )
+
+https://drive.google.com/file/d/1EDlSXR_iWZJmNXDP65wqIkodeBsdfTvW/view?usp=sharing 
